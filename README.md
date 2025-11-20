@@ -1,10 +1,10 @@
 # Azure-RooCode Compatible Middleware
 
-OpenRouter-compatible middleware for Azure AI models, enabling Roo-Code to use Azure's Claude Sonnet 4.5, GPT-5-Pro, and GPT-5.1 models.
+Middleware for Azure AI models, enabling Roo-Code to use Azure's Claude Sonnet 4.5, GPT-5-Pro, and GPT-5.1 models through the Azure provider.
 
 ## Features
 
-- 🔄 **OpenRouter-compatible API**: Drop-in replacement for OpenRouter API
+- 🔄 **Roo-Code Compatible**: Integrates with Roo-Code's Azure provider
 
 - 🚀 **Multiple Azure Models**: Support for Claude Sonnet 4.5, GPT-5-Pro, and GPT-5.1
 - 📡 **Streaming Support**: Full SSE streaming for real-time responses
@@ -311,7 +311,7 @@ npm run typecheck
 │  Roo-Code   │
 │             │
 └──────┬──────┘
-       │ OpenRouter API
+       │ Roo-Code API
        │ (Custom API Key)
        ▼
 ┌──────────────────────────────────┐
@@ -319,7 +319,7 @@ npm run typecheck
 │  Azure-RooCode Middleware        │
 │                                  │
 │  ┌────────────────────────────┐ │
-│  │  OpenRouter-Compatible     │ │
+│  │  Roo-Code Compatible      │ │
 │  │  API Endpoint              │ │
 │  └────────────┬───────────────┘ │
 │               │                  │

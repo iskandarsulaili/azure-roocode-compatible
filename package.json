@@ -1,7 +1,7 @@
 {
   "name": "@azure-roocode-compatible",
   "version": "1.0.0",
-  "description": "OpenRouter-compatible middleware for Azure AI models (Claude, GPT-5-Pro, GPT-5.1) to enable Roo-Code integration",
+  "description": "Middleware for Azure AI models (Claude, GPT-5-Pro, GPT-5.1) to enable Roo-Code Azure provider integration",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -22,7 +22,6 @@
   },
   "keywords": [
     "azure",
-    "openrouter",
     "roo-code",
     "middleware",
     "claude",

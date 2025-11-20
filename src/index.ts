@@ -45,7 +45,7 @@ async function createServer() {
     return {
       service: 'Azure-RooCode Compatible Middleware',
       version: '1.0.0',
-      description: 'OpenRouter-compatible API for Azure AI models',
+      description: 'Roo-Code compatible API for Azure AI models',
       endpoints: {
         health: 'GET /health',
         chat: 'POST /v1/chat/completions',
